@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Study Planner</title>
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <body>
+
+    <header class="header">
+    <h1>Student Study Planner</h1>
+    <button id="reset-btn">Reset All Data</button>
+</header>
+
+</header>
+
+    <main>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+            <h2>My Dashboard</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Subjects</h3>
+                    <p id="subject-count">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Tasks</h3>
+                    <p id="task-count">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completed-count">0</p>
+                </div>
+
+            </div>
+        </section>
+
+        
+<!-- Study Subjects -->
+<section class="subjects">
+
+    <h2>My Subjects</h2>
+
+    <div class="subject-input">
+        <input
+            type="text"
+            id="subject-input"
+            placeholder="Enter subject name"
+        >
+
+        <button id="add-subject-btn">
+            Add Subject
+        </button>
+    </div>
+
+    <ul id="subject-list"></ul>
+
+</section>
+
+
+<!-- Study Tasks Section -->
+<section class="tasks">
+
+    <h2>Today's Study Tasks</h2>
+
+    <div class="task-input">
+
+        <input
+            type="text"
+            id="task-input"
+            placeholder="Enter your study task"
+        >
+
+        <select id="task-priority">
+            <option value="High">High Priority</option>
+            <option value="Medium" selected>Medium Priority</option>
+            <option value="Low">Low Priority</option>
+        </select>
+
+        <button id="add-task-btn">
+            Add Task
+        </button>
+
+    </div>
+
+    <ul id="task-list"></ul>
+
+</section>
+<!-- Weekly Timetable Section -->
+<section class="timetable">
+
+    <h2>My Weekly Timetable</h2>
+
+    <div class="timetable-input">
+
+        <input type="text" id="schedule-subject"
+            placeholder="Enter subject">
+
+        <input type="text" id="schedule-topic"
+            placeholder="Enter study topic">
+
+        <select id="schedule-day">
+            <option value="">Select Day</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+        </select>
+
+        <input type="time" id="schedule-time">
+
+        <button id="add-schedule-btn">Add Schedule</button>
+
+    </div>
+
+    <ul id="timetable-list"></ul>
+
+</section>
+<!-- Exam Countdown Section -->
+<section class="exams">
+
+    <h2>My Exam Countdown</h2>
+
+    <div class="exam-input">
+
+        <input
+            type="text"
+            id="exam-name"
+            placeholder="Enter exam name"
+        >
+
+        <input
+            type="date"
+            id="exam-date"
+        >
+
+        <button id="add-exam-btn">Add Exam</button>
+
+    </div>
+
+    <ul id="exam-list"></ul>
+
+</section>
+<!-- Study Progress Section -->
+<section class="progress-section">
+
+    <h2>My Study Progress</h2>
+
+    <div class="progress-details">
+        <p>Total Tasks: <span id="progress-total">0</span></p>
+        <p>Completed: <span id="progress-completed">0</span></p>
+        <p>Pending: <span id="progress-pending">0</span></p>
+        <h3 id="progress-percentage">0%</h3>
+    </div>
+
+    <div class="progress-bar">
+        <div id="progress-fill"></div>
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+    <button id="theme-btn">🌙</button>
+
+</body>
+</html>
